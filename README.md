@@ -35,21 +35,18 @@ I'm most interested in the overlap of **systems engineering**, **data at scale**
 
 ### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=dotnet&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
 
 ### Frameworks & Technologies
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
@@ -115,7 +112,6 @@ I'm most interested in the overlap of **systems engineering**, **data at scale**
 | Role | Organization | Period | Highlights |
 |---|---|---|---|
 | Student Software Developer | USC Viterbi School of Engineering (K-12), Los Angeles | May 2026 – Present | Security dashboards with anomaly detection (Azure ML, Splunk, .NET); backend APIs and AI-integrated modules in enterprise CRM; stored procedures in auth pipelines; logging and monitoring pipelines |
-| Bioinformatics Research Assistant | USC, Los Angeles | Sep 2025 – Mar 2026 | ETL pipelines for RNA-seq data; processed 100M+ reads for TCR extraction |
 | Software Developer (Full Time) | Institute of Management and Foreign Studies (IMFS), Mumbai | Jul 2024 – May 2025 | Python and .NET REST APIs; PostgreSQL and MongoDB data layers; AWS deployments; Docker/Kubernetes microservices improving deployment efficiency and performance by 80% |
 | Web Developer Intern (Co-Op) | Mabella SkinCare, Mumbai | Jun 2023 – May 2024 | Full-stack CRM with React, Flask and PostgreSQL; Beautiful Soup scraping service for market analysis; database performance tuning |
 
@@ -169,15 +165,6 @@ Predicts Grand Prix podiums from historical and live race data. A Logistic Regre
 
 ---
 
-### 📝 ATS Resume Optimizer
-> *Python · Flask · SQLite · RAG · LaTeX · Docker*
-
-A local web app that takes a job description, retrieves confirmed experience from a persistent SQLite knowledge base, and produces a tailored resume PDF, verified to fit on exactly one page. Uses structured LLM outputs with prompt caching.
-
-[![Repo](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github)](https://github.com/awagh29/ATS-Resume-Optimizer)
-
----
-
 ### ⚡ WattSwap: P2P Renewable Energy Trading
 > *Solidity · React · Web3.js · Express · MongoDB · IoT*
 
@@ -197,12 +184,10 @@ My portfolio as a top-down pixel town: walk into buildings to read experience, p
 <details>
 <summary><b>More projects</b></summary>
 
-- **[TCR Sequence Extraction](https://github.com/AtharvaW29/TCR-Extraction-From-RNA-Sequences)**: MiXCR pipeline over 100M+ RNA-seq reads with 76% alignment efficiency (Python, R)
-- **[College Admission Prediction](https://github.com/AtharvaW29/College-Admission-Prediction-System)**: Random Forest + XGBoost ensemble, ROC AUC 0.81 train / 0.78 test, served via FastAPI and SageMaker
 - **[Pulse Thief](https://github.com/awagh29/Pulse-Thief)**: top-down adventure game (web build)
 - **[Enigma](https://github.com/awagh29/Team10_Enigma_GoldBuild)**: team game taken through alpha, beta and gold builds
 - **[ExplainatoryRAG](https://github.com/AtharvaW29/ExplainatoryRAG)**: a personalized explain-RAG system
-- **[LeetCode & OA Solutions](https://github.com/AtharvaW29/LeetCodeProblems_And_OA_Solutions)** · **[CSES C++ Solutions](https://github.com/AtharvaW29/CSES-Cpp-Solutions)**
+- **[LeetCode & CSES Solutions](https://github.com/AtharvaW29/LeetCodeProblems_And_OA_Solutions)** · **[CSES C++ Solutions](https://github.com/AtharvaW29/CSES-Cpp-Solutions)**
 
 </details>
 
@@ -211,19 +196,14 @@ My portfolio as a top-down pixel town: walk into buildings to read experience, p
 ## 🎓 Education
 
 **M.S. Computer Science**, University of Southern California *(Aug 2025 – May 2027)*  
-GPA: 3.57 | Distributed Systems · High-Performance Computing · Deep Learning · Advanced Computer Vision
+GPA: 3.57 | Analysis of Algorithms | Database Systems | Cyber Physical Systems | End to End Learning and Optimization | Natural Language Dialogue Systems | Machine Learning for Data Science | Information Retrieval | Advanced Game Consoles and Mobile Game Development
 
 **B.Tech Information Technology (Blockchain Honors)**, University of Mumbai *(Aug 2020 – May 2024)*  
 GPA: 4.0 / 4.0
 
 ---
 
-## 📄 Research
-
-**Bridging Energy Gaps: Blockchain-Enabled P2P Trading for Renewable Energy** *(2024)*  
-Peer-reviewed research on decentralized energy trading with smart contracts and real-time IoT sensor integration.
-[Read the paper](https://drive.google.com/file/d/1zLUzS5S13gGqnUjNrlcndFPUjHwXu3Ib/view)
-
+## 📄 Projects
 **ARES** *(ongoing, 2026)*  
 Learned reconstruction of missing LiDAR observations combined with barrier-function safety layers for quadrotor navigation through sensor outages.
 
@@ -239,8 +219,5 @@ Learned reconstruction of missing LiDAR observations combined with barrier-funct
 
 ---
 
-*"Build systems that scale, write code that lasts."*
-
-![Profile Views](https://komarev.com/ghpvc/?username=AtharvaW29&color=blue&style=flat-square)
-![School Profile Views](https://komarev.com/ghpvc/?username=awagh29&color=blue&style=flat-square)
+*"Build systems that scale, curate solutions that last."*
 </div>
